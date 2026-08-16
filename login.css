@@ -1,0 +1,70 @@
+/* Login Section */
+.login-section {
+  padding: 70px 8%;
+  text-align: center;
+}
+
+.login-card {
+  max-width: 380px;
+  margin: 0 auto;
+  padding: 35px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(141, 119, 251, 0.06);
+  border: 1px solid #f1f2f6;
+  text-align: left;
+}
+
+.login-card h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 24px;
+
+}
+
+.login-card h2 i {
+  color: rgb(134, 134, 254);
+  margin-right: 6px;
+}
+.login-card h2 span{
+    color:  rgb(134, 134, 254);
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #dfe6e9;
+  border-radius: 8px;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color:  rgb(134, 134, 254);
+}
+.btn-full{
+width: 100%;
+}
+.btn{
+     background-color: rgb(134, 134, 254);
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+
+}
